@@ -1,1 +1,20 @@
 .env
+.env.*
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# VCS and editor files
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Test and local-only artifacts
+test-ai-service.http
+*.log
+*.md
